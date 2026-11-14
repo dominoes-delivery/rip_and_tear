@@ -156,6 +156,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9e976849f0b053947abf9007699b9c7b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  stillThreshold: 0.1
+  maxStunTime: 1
+  minStunTime: 0.1
   health: 2
   gravity: 1
   enemyManager: {fileID: 0}
@@ -185,7 +188,7 @@ NavMeshAgent:
   m_AgentTypeID: 0
   m_Radius: 0.5
   m_Speed: 10
-  m_Acceleration: 3.4028235e+38
+  m_Acceleration: 10
   avoidancePriority: 50
   m_AngularSpeed: 120
   m_StoppingDistance: 0.5
