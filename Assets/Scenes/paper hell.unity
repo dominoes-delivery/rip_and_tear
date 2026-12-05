@@ -397,7 +397,8 @@ MonoBehaviour:
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 6275e822f5b2e7348b4cd11f2f52bd3a, type: 2}
   m_sharedMaterial: {fileID: -3404970355777609966, guid: 6275e822f5b2e7348b4cd11f2f52bd3a, type: 2}
-  m_fontSharedMaterials: []
+  m_fontSharedMaterials:
+  - {fileID: -3404970355777609966, guid: 6275e822f5b2e7348b4cd11f2f52bd3a, type: 2}
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
   m_fontColor32:
@@ -919,7 +920,8 @@ MonoBehaviour:
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 6275e822f5b2e7348b4cd11f2f52bd3a, type: 2}
   m_sharedMaterial: {fileID: -3404970355777609966, guid: 6275e822f5b2e7348b4cd11f2f52bd3a, type: 2}
-  m_fontSharedMaterials: []
+  m_fontSharedMaterials:
+  - {fileID: -3404970355777609966, guid: 6275e822f5b2e7348b4cd11f2f52bd3a, type: 2}
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
   m_fontColor32:
@@ -1718,7 +1720,8 @@ MonoBehaviour:
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 6275e822f5b2e7348b4cd11f2f52bd3a, type: 2}
   m_sharedMaterial: {fileID: -3404970355777609966, guid: 6275e822f5b2e7348b4cd11f2f52bd3a, type: 2}
-  m_fontSharedMaterials: []
+  m_fontSharedMaterials:
+  - {fileID: -3404970355777609966, guid: 6275e822f5b2e7348b4cd11f2f52bd3a, type: 2}
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
   m_fontColor32:
@@ -3690,7 +3693,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1197115381541895179, guid: f5526a15b81318e49b5cfdace39b9e1b, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 9.384739
+      value: 9.384735
       objectReference: {fileID: 0}
     - target: {fileID: 1197115381541895179, guid: f5526a15b81318e49b5cfdace39b9e1b, type: 3}
       propertyPath: m_LocalPosition.z
@@ -3935,7 +3938,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 186152540856729386, guid: 00676d78d3f526745bffd4b807ea49e6, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 9.384735
+      value: 12.384735
       objectReference: {fileID: 0}
     - target: {fileID: 186152540856729386, guid: 00676d78d3f526745bffd4b807ea49e6, type: 3}
       propertyPath: m_LocalPosition.z
@@ -3972,6 +3975,14 @@ PrefabInstance:
     - target: {fileID: 2407788964815936050, guid: 00676d78d3f526745bffd4b807ea49e6, type: 3}
       propertyPath: m_Name
       value: typa shi you see in an analog horror short (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6939511171021849603, guid: 00676d78d3f526745bffd4b807ea49e6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7680854872302428021, guid: 00676d78d3f526745bffd4b807ea49e6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.00000023841858
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -4549,7 +4560,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8712981432370282168, guid: b692b2df0f6fd1249b01095db01c66ac, type: 3}
       propertyPath: m_Name
-      value: AR-15_AMERICA_50CALIBER_DEAGLE_12GAUGE_SHOTGUN_POOP_TACOFELL_SKIBIDIRIZZLERGYATTFANUMTAXOHIO.
+      value: AR-15_AMERICA_50CALIBER_DEAGLE_12GAUGE_SHOTGUN_POOP_TACOFELL_SKIBIDIRIZZLERGYATTFANUMTAXOHIO_FORDMUSTANG.
       objectReference: {fileID: 0}
     - target: {fileID: 8712981432370282168, guid: b692b2df0f6fd1249b01095db01c66ac, type: 3}
       propertyPath: m_IsActive
@@ -4751,13 +4762,21 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1449647140}
     m_Modifications:
+    - target: {fileID: 672941878480407565, guid: f5526a15b81318e49b5cfdace39b9e1b, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1197115381541895179, guid: f5526a15b81318e49b5cfdace39b9e1b, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 1197115381541895179, guid: f5526a15b81318e49b5cfdace39b9e1b, type: 3}
       propertyPath: m_LocalPosition.x
       value: -42.748825
       objectReference: {fileID: 0}
     - target: {fileID: 1197115381541895179, guid: f5526a15b81318e49b5cfdace39b9e1b, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 10.164735
+      value: 12.384735
       objectReference: {fileID: 0}
     - target: {fileID: 1197115381541895179, guid: f5526a15b81318e49b5cfdace39b9e1b, type: 3}
       propertyPath: m_LocalPosition.z
@@ -4805,7 +4824,11 @@ PrefabInstance:
       objectReference: {fileID: 1494675784}
     - target: {fileID: 8398583421889400423, guid: f5526a15b81318e49b5cfdace39b9e1b, type: 3}
       propertyPath: m_Acceleration
-      value: 0
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 8691870764151004244, guid: f5526a15b81318e49b5cfdace39b9e1b, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.00000035762787
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

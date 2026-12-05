@@ -9,8 +9,24 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 274332555293017825, guid: f5526a15b81318e49b5cfdace39b9e1b, type: 3}
+      propertyPath: m_Volume
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 274332555293017825, guid: f5526a15b81318e49b5cfdace39b9e1b, type: 3}
       propertyPath: MinDistance
       value: 500
+      objectReference: {fileID: 0}
+    - target: {fileID: 1197115381541895179, guid: f5526a15b81318e49b5cfdace39b9e1b, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1197115381541895179, guid: f5526a15b81318e49b5cfdace39b9e1b, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1197115381541895179, guid: f5526a15b81318e49b5cfdace39b9e1b, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 1197115381541895179, guid: f5526a15b81318e49b5cfdace39b9e1b, type: 3}
       propertyPath: m_LocalPosition.x
@@ -66,7 +82,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3798834927031396691, guid: f5526a15b81318e49b5cfdace39b9e1b, type: 3}
       propertyPath: damage
-      value: 26
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 3798834927031396691, guid: f5526a15b81318e49b5cfdace39b9e1b, type: 3}
       propertyPath: cooldown
@@ -74,6 +90,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7444650389696290758, guid: f5526a15b81318e49b5cfdace39b9e1b, type: 3}
       propertyPath: health
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7882250693663389351, guid: f5526a15b81318e49b5cfdace39b9e1b, type: 3}
+      propertyPath: m_Radius
       value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 8013180623922434792, guid: f5526a15b81318e49b5cfdace39b9e1b, type: 3}
